@@ -24,4 +24,3 @@
 |7. | Stop | Turn off |
 
 # FUNCTION
-![Function tree]("C:\Users\Sakshi Habib\OneDrive\Pictures\function tree.png")
