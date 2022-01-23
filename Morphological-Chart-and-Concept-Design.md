@@ -22,3 +22,6 @@
 |6. | Indication after completion | Sensors for indicating |
 |  | | Send signal to controller |
 |7. | Stop | Turn off |
+
+# FUNCTION
+![Function tree]("C:\Users\Sakshi Habib\OneDrive\Pictures\function tree.png")
