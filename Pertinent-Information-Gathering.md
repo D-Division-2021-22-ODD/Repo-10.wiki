@@ -4,8 +4,11 @@ Agricultural robotics is the use of automation in agricultural procedures. It is
 ## NEED STATEMENT
 ARK Agri-Tech Ltd is developing a low cost Bot to overcome the labor challenges faced by farmers. The Bot is expected to do the basic tasks like watering, plucking flowers and fruits, spraying fertilizers and pesticides etc.
 
-### 1. Pesticide bot
-This study aims at developing unmanned pesticide sprayer that can be mobilized semi automatically pesticide is a hazardous component that acan affect human health when done manually .The mechanism in this robot is pesticide spraying and ability to navigate in the farm it moves on wheels and has a flexible sprayer arm to spary the pesticides on the crops this is powered by a DC motor . The sprayer
+## Pertinent Information Gathering
+|Sl.no| Bot name| Mechanism used|Links reffered|
+|-----|---------|--------------|--------------|
+|1|pesticide bot| This study aims at developing unmanned pesticide sprayer that can be mobilized semi automatically pesticide is a hazardous component that acan affect human health when done manually .The mechanism in this robot is pesticide spraying and ability to navigate in the farm it moves on wheels and has a flexible sprayer arm to spary the pesticides on the crops this is powered by a DC motor . The sprayer arm is fitted with a multi pored nosal so that it can cover more are and command for controlling robot movement and spraying pestcide by using a mobole app. This bot is not crop specific.|https://www.researchgate.net/publication/340827655_Agricultural_Robot_-A_pesticide_spraying_device ,file:///C:/Users/Hp/Downloads/pesticide.pdf|
+
 
   
 ## Pertinent Information Gathering
